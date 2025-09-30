@@ -1,0 +1,62 @@
+Advanced Data Analytics Lessons
+
+🔹 Lesson 1: Introduction to Real-Time Analytics
+=================================================
+Summary:
+Unlike batch processing, real-time analytics processes data as it’s generated.
+Tools: Apache Kafka, Spark Streaming, Flink
+Use cases: fraud detection, live dashboards, IoT monitoring
+
+Example:
+E-commerce platforms detect suspicious transactions within milliseconds.
+
+
+🔹 Lesson 2: Apache Kafka Basics
+=================================
+Summary:
+Kafka is a distributed streaming platform.
+Producers → publish data
+Consumers → read data
+Topics → data channels
+
+Example:
+A banking system uses Kafka topics to stream transactions and detect fraud in real time.
+
+
+🔹 Lesson 3: Stream Processing with PySpark
+=============================================
+Summary:
+PySpark Streaming processes live data in mini-batches.
+readStream() → pull real-time data
+Transformations → filter, aggregate
+writeStream() → push to dashboards
+
+Example:
+Process stock market data every 5 seconds to calculate moving averages.
+
+
+🔹 Lesson 4: Fraud Detection Models
+=====================================
+Summary:
+Fraud detection combines ML + real-time data.
+Feature engineering (transaction patterns)
+Anomaly detection (Isolation Forest, Autoencoders)
+Classification models (Logistic Regression, Random Forests)
+
+Example:
+A bank reduced credit card fraud by 40% using real-time ML models.
+
+
+🔹 Lesson 5: Case Study – Real-Time Banking Analytics
+===================================================
+Summary:
+---------
+Stream transactions using Kafka
+Process fraud rules with PySpark
+Apply ML model for anomaly detection
+Update fraud detection dashboard in seconds
+
+Example:
+A bank built a real-time fraud alert system preventing millions in losses.
+
+
